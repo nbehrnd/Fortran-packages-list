@@ -328,6 +328,8 @@
 
 [fortran-git](https://github.com/interkosmos/fortran-git): Fortran 2008 ISO C binding interfaces to [libgit2](https://github.com/libgit2/libgit2), by interkosmos
 
+[fortsym](https://github.com/lazy-fortran/fortsym): computer algebra for Fortran: derive expressions symbolically, generate Fortran and CUDA kernels from them, and check generated or hand-written code against the symbolic definition, all inside the normal build and test run, by Christopher Albert
+
 [fpm-deps](https://github.com/ivan-pi/fpm-deps): generates dependency graphs of Fortran packages, by Ivan Pribec
 
 [fpm-gdb](https://github.com/urbanjost/fpm-gdb): plugin for FPM that runs gdb in vim on Linux, by urbanjost
@@ -436,6 +438,8 @@
 
 [M_hashkeys](https://github.com/urbanjost/M_hashkeys): collection of hash key generator modules, by urbanjost
 
+[MORTon Indexer (Z-order) Fortran environment (MORTIF)](https://github.com/szaghi/MORTIF): library to encode and decode multidimensional integer indexes into Morton's Z-order, by Stefano Zaghi and Francesco Salvadore
+
 [Multidimensional Array Containers (MAC)](https://github.com/irukoa/MAC): library to create and manipulate arrays of any rank, by Álvaro R. Puente-Uriona, meant to serve as a building block for codes that expand on "rank-agnostic" programming
 
 [repot](https://github.com/degawa/repot): abstract data types designed for the repository pattern for reading configuration files in Fortran, by Tomohiro Degawa. The repository pattern is a design pattern that makes an object persistent in a repository and reconstructs it from the repository. [Repot_examples](https://github.com/degawa/repot_examples) has practical usage examples.
@@ -485,6 +489,8 @@
 [fpq](https://github.com/freevryheid/fpq): modules with PostgreSQL (libpq) Fortran bindings, by Andre Smit
 
 [libpq-fortran](https://github.com/ShinobuAmasaki/libpq-fortran): interface by ShinobuAmasaki to the PostgreSQL [libpq C Library](https://www.postgresql.org/docs/current/libpq.html)
+
+[MongrelDB-Fortran](https://github.com/visorcraft/MongrelDB-Fortran): client for MongrelDB - embedded and server database with SQL, vector search, full-text search, and AI-native retrieval, by visorcraft
 
 [Open Database Connectivity (odbc.f)](https://github.com/davidpfister/odbc.f): interface designed to enable seamless interaction between Fortran applications and relational databases through the Open Database Connectivity (ODBC) standard, by David Pfister. It provides modules and procedures that allow developers to connect to ODBC-compliant databases, execute SQL queries, and manage data.
 
@@ -588,6 +594,8 @@
 
 ## File I/O
 
+[capnp-fortran](https://github.com/HaoZeke/capnp-fortran): implementation of Cap'n Proto serialization: the wire format runtime, stream framing, the packed codec, canonicalization, and a capnpc-fortran schema compiler backend, by Rohit Goswami. No C library underneath; only iso_fortran_env kinds and, for the optional C API, iso_c_binding.
+
 [fcat](https://github.com/soonsimple/fcat): port of `cat` command used to concatenate file(s) to standard output, by soonsimple
 
 [fed](https://github.com/degawa/fed): functions to make it easier to create Fortran edit descriptors, by Tomohiro Degawa
@@ -619,8 +627,6 @@
 [h5fortran-mpi](https://github.com/scivision/h5fortran-mpi): HDF5-MPI parallel Fortran object-oriented interface, from scivision
 
 [hdf5-benchmark](https://github.com/scivision/hdf5-benchmark): benchmarking speed of HDF5 writes from MPI parallel workers, by scivision
-
-[M_display](https://github.com/urbanjost/M_display): standard Fortran 95 module for printing scalars, vectors, and matrices to external files, by urbanjost. The module can display variables of default kind of all intrinsic types (integer, real, complex, logical, and character), and add-on modules are provided for data of the nondefault kind. 
 
 [h5fortran](https://github.com/geospace-code/h5fortran): Simple, robust, thin HDF5 polymorphic Fortran read/write interface, by geospace-code
 
@@ -794,6 +800,8 @@
 
 [ForColormap](https://github.com/vmagnin/forcolormap): small colormap library independent of any graphical toolkit, by Vincent Magnin et al. It just converts a real value to RGB values, that can be used with any toolkit offering bitmap drawing.
 
+[FORtran Easy Svg Interactive Gnuplot-like Html Tool (foresight)](https://github.com/szaghi/foresight): interactive HTML, SVG and text plots from a Fortran library or a gnuplot-style command line, by Stefano Zaghi
+
 [forIGES](https://github.com/rweed/forIGES): utilities for reading and writing a subset of the [IGES](https://en.wikipedia.org/wiki/IGES) CAD file entities described in the IGES 5.3 specification, by rweed. The focus of forIGES is on geometric entities such as NURBS curves and surfaces.
 
 [ForImage](https://github.com/gha3mi/forimage): library for working with image files ([PNM format](https://en.wikipedia.org/wiki/Netpbm)) and managing colors effectively, by Seyed Ali Ghasemi
@@ -803,6 +811,8 @@
 [fortplotlib](https://github.com/krystophny/fortplotlib): native plotting inspired by [matplotlib.pyplot](https://matplotlib.org/3.5.3/api/_as_gen/matplotlib.pyplot.html) and [pyplot-fortran](https://github.com/jacobwilliams/pyplot-fortran), by Christopher Albert. It also has a Python interface installable via pip that can be used as a drop-in replacement for matplotlib.pyplot for a limited set of features.
 
 [fortran-dialog](https://github.com/interkosmos/fortran-dialog): wrapper module by interkosmos around [dialog](https://invisible-island.net/dialog/) to create text user interfaces in Fortran 2008, similar to [pythondialog](https://pythondialog.sourceforge.io/) for Python
+
+[Fortran Immediate-mode GUI for User interfaces, Rendering and Exploration (figure)](https://github.com/szaghi/figure): interactive windows, widgets and plots for Fortran programs: Dear ImGui and ImPlot on SDL3 and OpenGL 3, on Linux, macOS and Windows, with gfortran, nvfortran and Intel ifx, by Stefano Zaghi. Immediate mode: no widget objects, handles or callbacks; the interface is declared every frame, and its state is the program's own variables.
 
 [Fortran Intuitive Graphics (fig)](https://github.com/AnonMiraj/fig): provide intuitive graphics capabilities, by AnonMiraj. It offers basic 2D primitives such as lines, circles, ellipsis, and rectangles for creating graphical representations.
 
@@ -819,6 +829,8 @@
 [Fortran Terminal (fortty)](https://github.com/awvwgk/fortty): create colorful terminal applications in Fortran, by Sebastian Ehlert
 
 [fortran-xlib](https://github.com/interkosmos/fortran-xlib): collection of ISO C binding interfaces to Xlib for Fortran 2003, by interkosmos. Currently, only a subset of Xlib is implemented. In order to work with XPM files, interfaces to libxpm are included.
+
+[fortui](https://github.com/lazy-fortran/fortui): library for creating terminal user interfaces, by Christopher Albert. It is a semantic UI framework with declarative/immediate composition over a retained incremental runtime whose design aims to realize the same application intent through native controls, custom graphics, web DOM, terminals, and headless automation while preserving platform-specific capabilities.
 
 [fplot](https://github.com/jchristopherson/fplot): provides a convenient interface for plotting with Gnuplot, by jchristopherson
 
@@ -978,6 +990,8 @@
 
 ## Mesh Generation
 
+[FOrtran Surfaces, Solids, Immersed boundaries and Level sets (FOSSIL)](https://github.com/szaghi/FOSSIL): geometry for simulation codes: surfaces and 2-D curves read, repaired, processed and measured; signed distances and level sets; immersed-boundary queries and AMR tagging; exact cut cells and their solver support; curvilinear blocks and overset assembly; body-fitted grids; moving bodies and collision; on the CPU or bit-exact on the GPU, by Stefano Zaghi.
+
 [geompack](https://github.com/jchristopherson/geompack): modernization by Jason Christopherson of the [GEOMPACK](https://www.sciencedirect.com/science/article/abs/pii/0961355291900364) Fortran 77 library by Barry Joe for computing Delaunay triangulations
 
 [gmsh-fpm](https://github.com/gnikit/gmsh-fpm): provides access to the Fortran F2018 API of Gmsh, examples of how to use the Fortran API, and a Fortran compiled executable for Gmsh itself, by gnikit
@@ -1003,6 +1017,8 @@
 [forncnn](https://github.com/mizu-bai/forncnn): experimental Fortran binding for [ncnn](https://github.com/Tencent/ncnn) c_api, by mizu-bai. Ncnn is a high-performance neural network inference framework optimized for the mobile platform.
 
 [Fortran FLANN binding](https://github.com/ivan-pi/fortran-flann): Fortran bindings to the FLANN library for performing fast approximate nearest neighbor searches in high dimensional spaces, by ivan-pi
+
+[fortgp](https://github.com/lazy-fortran/fortgp): implementation of exact, zero-mean scalar Gaussian-process regression, by Christopher Albert. The squared-exponential covariance has amplitude measured as a standard deviation and one positive length per input dimension, in that input's units. 
 
 [Inference-Engine](https://github.com/BerkeleyLab/inference-engine): software library by Damian Rouson et al. for researching ways to efficiently propagate inputs through deep, feed-forward neural networks exported from Python by the companion package nexport
 
@@ -1324,6 +1340,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [fortran-bessels](https://github.com/perazz/fortran-bessels): Fortran port (stub) of the Bessels.jl repository, by Federico Perini et al.
 
+[legendre_polynomial_closed_form_fortran](https://github.com/DSCF-1224/legendre_polynomial_closed_form_fortran): evaluates the Legendre polynomials Pn(x) directly from their closed-form coefficients, by DSCF_1224. Each coefficient is an exact integer over a common denominator of 2^n, computed via Python's math.comb when the .fypp source is expanded to Fortran by Fypp. 
+
 [libcoul90](https://github.com/banana-bred/libcoul90): calculates real-valued Coulomb and Bessel functions for real-valued arguments, with code by A. R. Barnett updated by banana-bred
 
 [libcoulcc](https://github.com/banana-bred/libcoulcc): calculates complex-valued Coulomb and Bessel functions for real-valued arguments, by banana-bred. An associated paper is [COULCC: A continued-fraction algorithm for Coulomb functions of complex order with complex arguments](https://github.com/banana-bred/libcoulcc), by I.J. Thompson and A.R. Barnett, <i>Computer Physics Communications</i> (1985).
@@ -1343,6 +1361,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 [fitpack](https://github.com/perazz/fitpack): modern Fortran translation by Federico Perini of the [FITPACK](http://www.netlib.org/dierckx) package for curve and surface fitting by Paul Dierckx
 
 [FJsample](https://github.com/RJaBi/FJsample): jackknife resampling, with Python bindings, by Ryan Bignell
+
+[fortvine](https://github.com/Bluerrror/fortvine): vine copulas: 111 pair-copula families with exact parameter scores, vine selection, densities, Rosenblatt transforms and simulation, by Shahab Aldin Shojaeezadeh. There is a typed Fortran API (fortvine_api), a C ABI, and thin Python and R packages that call the same compiled Fortran library — every density, fit and simulation runs in Fortran whichever language is used.
 
 [Fortran Statistics and Machine Learning Library (fsml)](https://github.com/sebastian-mutz/fsml): scientific toolkit consisting of common statistical and machine learning procedures, including basic statistics (e.g., mean, variance, correlation), common statistical tests (e.g., t-test, Kolmogorov-Smirnov), linear parametric methods and models (e.g., principal component analysis, discriminant analysis, Bayesian classifier), and non-linear statistical and machine learning procedures (e.g., k-means clustering), by Sebastian G. Mutz
 
@@ -1477,7 +1497,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 
 -----
-time elapsed (s): 2722.69
+time elapsed (s): 3307.39
 
 
-date of check: 2026-11-15 12:38:02 GMT
+date of check: 2026-11-22 13:22:17 GMT
