@@ -326,6 +326,8 @@
 
 [format-fortran](https://github.com/jmriff/format-fortran): lightweight pretty-printer (indenter) for free-form Fortran source code, by J. Riff
 
+[fortcache](https://github.com/lazy-fortran/fortcache): compiler cache for Fortran, by Christopher Albert. It wraps a gfortran compilation, keys it by the compiler, the arguments, the (preprocessed) source, its include files and the module files it uses, and restores the stored object and module files when nothing changed.
+
 [Fortran Debug Utilities](https://github.com/plevold/fortran-debug-utils): collection of some utilities useful for debugging code, by Pål Levold
 
 [fortran-git](https://github.com/interkosmos/fortran-git): Fortran 2008 ISO C binding interfaces to [libgit2](https://github.com/libgit2/libgit2), by interkosmos
@@ -337,6 +339,8 @@
 [fpm-gdb](https://github.com/urbanjost/fpm-gdb): plugin for FPM that runs gdb in vim on Linux, by urbanjost
 
 [fpm-makefile](https://github.com/urbanjost/fpm-makefile): fpm plugin that resolves a project's dependency graph and generates a standalone, portable GNU Makefile, by urbanjost
+
+[fpm-modules](https://github.com/davidpfister/fpm-modules): FPM module to generate module dependency charts, by David Pfister
 
 [fpm-search](https://github.com/urbanjost/fpm-search): finds information about registered fpm (Fortran Package Manager) packages, by urbanjost
 
@@ -488,6 +492,8 @@
 
 ## Databases
 
+[duckdb](https://github.com/freevryheid/duckdb): bindings to DuckDB C API, by Andre Smit and Ludovico Nicotina. DuckDB provides column-based data storage in contrast to other databases (SQLIte, PostgreSQL, etc) that are row-based
+
 [fortran-lmdb](https://github.com/interkosmos/fortran-lmdb): collection of interface bindings by interkosmos by the OpenLDAP [Lightning Memory-Mapped Database](http://www.lmdb.tech/doc/) (LMDB), a B-tree-based database management library modeled loosely on the BerkeleyDB API
 
 [fortran-sqlite3](https://github.com/interkosmos/fortran-sqlite3): Fortran 2018 interface bindings to SQLite 3, by interkosmos
@@ -624,6 +630,8 @@
 
 [fortxarray](https://github.com/egiovan/fortxarray): lightweight, modern, object-oriented wrapper for NetCDF designed for seamless interoperability with Python's Xarray, by Edmondo Giovannozzi (ENEA). It abstracts NetCDF's complex C-style API into a simple, crash-safe Fortran type.
 
+[fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
+
 [High Performance Parallel Data Interface to HDF5 (h5part)](https://github.com/zoziha/h5part): interface to the structured HDF5 data format that stores multiple time-step data for particle simulation scenarios and can be used for ParaView / VisIt visualization, by zoziha
 
 [IO Fortran Library](https://github.com/acbbullock/IO-Fortran-Library): module providing high level routines for doing internal and external IO, by Austin C. Bullock. In particular, the module provides a handful of generic interfaces for performing string-based and array-based IO that are useful for recording program data, reading data into programs, and for writing formatted logs and output. 
@@ -648,6 +656,8 @@
 
 [parquet-fortran](https://github.com/etempel/parquet-fortran): read and write parquet files, with the table's schema and metadata defined in the MAML format and converted to VOTable-style metadata in the parquet header, by Elmo Tempel. Around that sit the utilities a program reading columnar data usually needs — statistics, numerics, astronomy, random numbers and spatial search, program infrastructure — each importable on its own, and most of them free of any Arrow dependency.
 
+[protobuf-fortran](https://github.com/jacobwilliams/protobuf-fortran): implementation of Protocol Buffers: a runtime library for the binary wire format, and protoc-gen-fortran, a protoc plugin (written in Fortran) that generates Fortran modules from .proto files, by Jacob Williams. Protobuf is Google’s language-neutral, platform-neutral, extensible mechanism for serializing structured data – XML, but smaller, faster, and simpler.
+
 [qfyaml](https://github.com/yantosca/qfyaml): quick Fortran YAML parser, by Bob Yantosca
 
 [Return of JSON for Fortran (rojff)](https://github.com/everythingfunctional/rojff): with an interface inspired by [jsonff](https://gitlab.com/everythingfunctional/jsonff), the data semantics and parser are redesigned to allow for high performance, by Brad Richardson and kmorris
@@ -657,6 +667,8 @@
 [toml-f](https://github.com/toml-f/toml-f): TOML parser implementation for data serialization and deserialization in Fortran. [jonquil](https://github.com/toml-f/jonquil) provides a compatibility layer to enable TOML Fortran using libraries to consume JSON as well as allow JSON consuming libraries to try out TOML.
 
 [VTKFortran](https://github.com/szaghi/VTKFortran): parse and emit files conforming VTK (XML) standard, by szaghi et al.
+
+[zip-fortran](https://github.com/jacobwilliams/zip-fortran): read, write and modify ZIP archives, by Jacob Williams. Implements DEFLATE compression and decompression, ZIP64 support, and CRC checking.
 
 
 
@@ -746,6 +758,8 @@
 
 [fwalk](https://github.com/freevryheid/fwalk): Fortran bindings by Andre Smit for [libcwalk](https://github.com/likle/cwalk), a lightweight C path manipulation library for Unix and Windows
 
+[fx](https://github.com/lazy-fortran/fx): general-purpose infrastructure library with modules for string and path manipulation, hashing, caching, directed acyclic graphs, JSON parsing and generation, command-line parsing, process execution, file monitoring, logging, unit testing, the Language Server Protocol (LSP), and Model Context Protocol (MCP), by Christopher Albert
+
 [general-purpose-fortran](https://github.com/urbanjost/general-purpose-fortran): non-numeric tasks such as command-line parsing, string functions, date-and-time manipulation and display, interfacing to the C POSIX system routines, by urbanjost
 
 [jflib](https://github.com/jabbalaci/jflib): utility library with assertions, constants, type conversions, string methods, a variable-length string type, and simpler command-line arguments, by Laszlo Szathmary
@@ -806,6 +820,8 @@
 
 ## Graphics, Plotting, and User Interfaces
 
+[ANSIColorCodes](https://github.com/bmuralid/ANSIColorCodes): comprehensive library for colored terminal output using ANSI escape codes, by bmuralid. This library provides easy-to-use functions for adding colors, styles, and formatting to applications.
+
 [cairo-fortran](https://github.com/vmagnin/cairo-fortran): libcairo bindings for Fortran from the gtk-fortran project available as a separate fpm package, by Carlos Une
 
 [fdata2pyplot](https://github.com/GasinAn/fdata2pyplot): simple module for passing Fortran output to a Python script to later use Matplotlib to make a figure, by Jiachen An
@@ -859,6 +875,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 [gtk-fortran](https://github.com/vmagnin/gtk-fortran): cross-platform library to build Graphical User Interfaces (GUI), by Vincent Magnin et al. Gtk-fortran is a partial GTK / Fortran binding 100% written in Fortran, thanks to the ISO_C_BINDING module for interoperability between C and Fortran. [gtk-fortran-extra](https://github.com/vmagnin/gtk-fortran-extra) has extra examples under an MIT license
 
 [M_attr](https://github.com/urbanjost/M_attr): set terminal text attributes using ANSI escape sequences
+
+[M_boxes](https://github.com/urbanjost/M_boxes): zero-dependency, object-oriented Text User Interface (TUI) widget framework with cross-platform POSIX and Windows 10/11 Virtual Terminal support, by urbanjost. It has polymorphic widgets, declarative ASCII/UTF-8 Form blueprints, full UTF-8 support, viewport and input scrolling, flicker-free diff rendering and ANSI capture, and mouse and resize Support.
 
 [M_calcomp](https://github.com/urbanjost/M_calcomp): old graphics library used in conjunction with M_draw for work with old codes, by urbanjost. The CALCOMP library is a simple set of FORTRAN callable graphic routines that allows users to quickly construct plots.
 
@@ -934,6 +952,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [finterp](https://github.com/jacobwilliams/finterp): performs multidimensional (1D-6D) linear interpolation of data on a regular grid, by Jacob Williams. The code is written in modern Fortran (2003/2008) and is object-oriented and thread safe.
 
+[Fortran Library for Interpolating and Evaluating Splines (FLIES)](https://github.com/jkkr2/FLIES): spline library for operations on B-spline based shapes as e.g. wings or rotor blades, by jkkr2 and RiekeJ. It provides easy-to-use classes with high level interfaces.
+
 [interpolation](https://github.com/furstj/interpolation): Matlab/Octave-like interpolation functions such as linear and PCHIP (Piecewise Cubic Hermite Interpolating Polynomial), by Jiří Fürst
 
 [PCHIP](https://github.com/jacobwilliams/PCHIP): piecewise cubic Hermite interpolation of data, by Jacob Williams. It features software to produce a monotone and "visually pleasing" interpolant to monotone data.
@@ -992,6 +1012,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [polynomial_arnoldi](https://github.com/loiseaujc/polynomial_arnoldi): polynomial Arnoldi preconditioner for GMRES, applied to the 2D Poisson equation, by Jean-Christophe Loiseau
 
+[qdldl-fortran](https://github.com/jacobwilliams/qdldl-fortran): port of QDLDL, the sparse $LDL^T$ solver for quasi-definite matrices used inside the OSQP solver, by Jacob Williams. It comes with fill-reducing orderings (AMD and reverse Cuthill–McKee) and an object-oriented interface. 
+
 [qrupdate-ng](https://github.com/mpimd-csc/qrupdate-ng): library for fast updating of QR, LU, and Cholesky decompositions, by Jaroslav Hajek, updated by M. Koehler and C. Himpe
 
 [spag_lapack](https://github.com/urbanjost/spag_lapack): experimental WIP of LAPACK processed with plusFORT spag(1) and configured to build with FPM, by urbanjost
@@ -1040,11 +1062,15 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [forncnn](https://github.com/mizu-bai/forncnn): experimental Fortran binding for [ncnn](https://github.com/Tencent/ncnn) c_api, by mizu-bai. Ncnn is a high-performance neural network inference framework optimized for the mobile platform.
 
+[fortgp](https://github.com/lazy-fortran/fortgp): implementation of exact, zero-mean scalar Gaussian-process regression, by Christopher Albert. The squared-exponential covariance has amplitude measured as a standard deviation and one positive length per input dimension, in that input's units.
+
 [FortInfer](https://github.com/thirawat27/FortInfer): modern LLM inference engine written from scratch, by Thirawat Sinlapasomsak. It runs the same GGUF files as llama.cpp and decodes on an NVIDIA GPU at 76–96 % of llama.cpp's speed (91 % on average).
+
+[fortml](https://github.com/lazy-fortran/fortml): machine-learning library providing dense regression (including weighted Bayesian-ridge posterior inference), binary classification, neural models, exact and approximate Gaussian processes, lazy linear operators, and optimizer-facing derivative products, by Christopher Albert
 
 [Fortran FLANN binding](https://github.com/ivan-pi/fortran-flann): Fortran bindings to the FLANN library for performing fast approximate nearest neighbor searches in high dimensional spaces, by ivan-pi
 
-[fortgp](https://github.com/lazy-fortran/fortgp): implementation of exact, zero-mean scalar Gaussian-process regression, by Christopher Albert. The squared-exponential covariance has amplitude measured as a standard deviation and one positive length per input dimension, in that input's units. 
+[fortransformer](https://github.com/pueo-labs/fortransformer): transformer inference engine, by Nick Seal. Verified against llama.cpp, run on every CPU and GPU its compilers can target, and kept small enough to read end to end.
 
 [Inference-Engine](https://github.com/BerkeleyLab/inference-engine): software library by Damian Rouson et al. for researching ways to efficiently propagate inputs through deep, feed-forward neural networks exported from Python by the companion package nexport
 
@@ -1060,6 +1086,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [ForSolver](https://github.com/gha3mi/forsolver): solves linear and nonlinear equations, by Seyed Ali Ghasemi. For nonlinear equations the available methods are newton, newton-modified, newton-quasi-fd, newton-quasi-fd-modified, newton-quasi-cs, and newton-quasi-cs-modified, where "fd" and "cs" stand for the finite difference and complex step methods.
 
+[hompack](https://github.com/HugoMVale/hompack): package for finding zeros or fixed points of nonlinear systems using globally convergent probability-one homotopy algorithms, by Hugo Vale. It is a modernization of [HOMPACK90](https://github.com/vtopt/hompack90), intended to make the library easier to use and maintain. 
+
 [Nonlinear Equation Solver with Modern Fortran (nlesolver-fortran)](https://github.com/jacobwilliams/nlesolver-fortran): basic Newton-Raphson type nonlinear equation solver for dense systems with m functions of n input variables, by Jacob Williams. Uses LAPACK routines (dgesv or dgels) to solve the linear system.
 
 [polyhomocont](https://github.com/EVADEVacStab/polyhomocont): library for computing all isolated complex solutions of square systems of polynomial equations F(x) = 0, x ∈ Cⁿ, with homotopy continuation, from EVADEVacStab
@@ -1067,6 +1095,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 
 ## Numerical Methods
+
+[arithmetic_geometric_mean_fortran](https://github.com/DSCF-1224/arithmetic_geometric_mean_fortran): library for computing the arithmetic-geometric mean (AGM) of two non-negative floating-point numbers, by DSCF-1224. There are two interfaces:
 
 [fastconv](https://github.com/gronki/fastconv): simple library for 1D and 2D convolutions, by Dominik Gronkiewicz
 
@@ -1178,7 +1208,11 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [daqp-fortran](https://github.com/jacobwilliams/daqp-fortran): port of [DAQP](https://github.com/darnstrom/daqp), the dual active-set solver for dense convex quadratic programs by Daniel Arnström, with an object-oriented interface, by Jacob Williams. It is suitable for small and medium dense QPs (up to a few hundred variables) where the Hessian is factored once per QP, and the working set's factorization is updated, not recomputed, at each iteration and for sequences of similar QPs (model predictive control, SQP) where new data can be given without refactoring, and each solve starts from the previous working set.
 
+[evortran](https://gitlab.com/thomas.biekoetter/evortran): library designed to implement genetic algorithms for optimization problems, by Thomas Biekötter. With evortran, users can quickly apply genetic algorithms to a wide
+
 [ForTimize](https://github.com/fedebenelli/ForTimize): aims to standarize the way to call optimization functions to ease the process of selecting algorithms to optimize problems, by Federico E. Benelli. The gradient descent and Nelder-Mead algorithms are implemented.
+
+[fortopt](https://github.com/lazy-fortran/fortopt): differentiable optimization algorithms, by Christopher Albert. Adam, AdamW, Adagrad, dense BFGS, bound-constrained L-BFGS-B, Levenberg-Marquardt, Gauss-Newton, a trust-region Newton–Krylov method and Newton-MR are implemented. 
 
 [fmin](https://github.com/jacobwilliams/fmin): derivative-free 1D function minimizer in modern Fortran, by Jacob Williams
 
@@ -1234,6 +1268,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Framework for Extensible Asynchronous Task Scheduling (FEATS)](https://github.com/sourceryinstitute/FEATS): project to develop a parallel Fortran 2018 asynchronous, task-scheduling framework for use in a range of applications, from sourceryinstitute
 
+[HPC Environment, Ranks, Accounting, Logging, Devices (HERALD)](https://github.com/szaghi/HERALD): ranks and node topology, named timers reduced over the ranks, the memory budget of a rank, messages with the rank prefix, a fatal path that stops every rank, and the binding of ranks to devices, by Stefano Zaghi
+
 [OpenACC Fortran Memory Library (OAFML)](https://github.com/szaghi/OAFML): eases handling OpenACC memory offloading on devices (GPU), in Fortran 2003+ with OpenACC directives standard compliant, by Francesco Salvadore et al. 
 
 
@@ -1245,6 +1281,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 [Generated Interpolations and Derivatives, Exact to Order N (GIDEON)](https://github.com/szaghi/GIDEON): finite-difference and finite-volume stencil operators for HPC: derivatives of order 1 to 6, values and derivatives at faces, conversions between cell averages and point values, centred and upwind, and the 3-D gradient, divergence, curl and Laplacian; flux-form dissipation, filters and compact (Padé) operators with their line solvers, by Stefano Zaghi
 
 [Riemann solvers and Upwind fluxes for Two-state Hyperbolic problems (RUTH)](https://github.com/szaghi/RUTH): exact and approximate Riemann solvers for HPC: one pure, device-callable kernel per solver, the exact solution as the reference every approximate solver is tested against, no dynamic dispatch where the faces are swept, by Stefano Zaghi
+
+[Smoothness-weighted ENO, TENO and Hybrids (SETH)](https://github.com/szaghi/seth): high-order non-oscillatory reconstruction and interpolation for HPC, by Stefano Zaghi. The successor of [WenOOF](https://github.com/Fortran-FOSS-Programmers/WenOOF): one pure, device-callable kernel per scheme, coefficients as compile-time constants, no dynamic dispatch where the cells are swept.
 
 
 
@@ -1482,6 +1520,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 ## Time Series
 
+[burg_method_fortran](https://github.com/vzbrodov/burg_method_fortran): library for Burg autoregressive modelling and Maximum Entropy Method (MEM) spectral estimation of complex-valued time series, by vzbrodov
+
 [dynamics](https://github.com/jchristopherson/dynamics): library of routines for the analysis of dynamic systems, by Jason Christopherson. It can compute linear frequency response functions for LTI systems, perform modal analysis of an LTI system, compute the frequency response of nonlinear systems in such a manner as to expose nonlinear behaviors such as jump phenomenon, and fit transfer functions to experimental data.
 
 [fortsa](https://github.com/zoziha/fortsa): univariate time series analysis and ARIMA modeling package, by zoziha
@@ -1549,7 +1589,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 
 -----
-time elapsed (s): 2463.24
+time elapsed (s): 2668.66
 
 
-date of check: 2026-12-06 13:53:40 GMT
+date of check: 2026-12-13 19:42:25 GMT
