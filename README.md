@@ -286,6 +286,8 @@
 
 [diffstruc](https://github.com/nedtaylor/diffstruc): library that provides automatic differentiation capabilities through use of an array derived type, by Ned Thaddeus Taylor. It has implemented both forward and reverse mode automatic differentiation.
 
+[fortad](https://github.com/lazy-fortran/fortad): source-transformation automatic differentiation (AD): it reads a procedure and writes its derivative as standard Fortran, with no runtime library or compiler plug-in, by Christian Albert
+
 
 
 ## Benchmarks and Benchmarking
@@ -411,6 +413,8 @@
 [collections](https://github.com/jchristopherson/collections): set of types supporting collections in Fortran, by Jason Christopherson. Currently, the library contains a generic, dynamically sizable list and a generic linked-list type.
 
 [enhanced-allocatables](https://github.com/PierUgit/enhanced-allocatables): proposal to extend allocatable arrays to be dynamically reallocatable/resizable, with an implementation that calls C++, by PierUgit
+
+[fdata](https://github.com/Atlas-Foundation-Org/fdata): handy in-memory netCDF Dataset for 1-D arrays only (making it similar to a pandas DataFrame), by HvK Oklawingu. It is a modernized fork of the original [dataset1d](https://github.com/perrette/dataset1d) project by perrette.
 
 [for_fifo_queue](https://github.com/jordan4ibanez/for_fifo_queue): dense linked fifo queue, by jordan4ibanez. It is dense because it allows unlimited polymorphism in the queue without using additional indirection.
 
@@ -630,6 +634,8 @@
 
 [fortxarray](https://github.com/egiovan/fortxarray): lightweight, modern, object-oriented wrapper for NetCDF designed for seamless interoperability with Python's Xarray, by Edmondo Giovannozzi (ENEA). It abstracts NetCDF's complex C-style API into a simple, crash-safe Fortran type.
 
+[fortzip](https://github.com/lazy-fortran/fortzip): DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) compression and decompression with CRC-32 and Adler-32, by Christopher Albert
+
 [fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
 
 [High Performance Parallel Data Interface to HDF5 (h5part)](https://github.com/zoziha/h5part): interface to the structured HDF5 data format that stores multiple time-step data for particle simulation scenarios and can be used for ParaView / VisIt visualization, by zoziha
@@ -667,6 +673,8 @@
 [toml-f](https://github.com/toml-f/toml-f): TOML parser implementation for data serialization and deserialization in Fortran. [jonquil](https://github.com/toml-f/jonquil) provides a compatibility layer to enable TOML Fortran using libraries to consume JSON as well as allow JSON consuming libraries to try out TOML.
 
 [VTKFortran](https://github.com/szaghi/VTKFortran): parse and emit files conforming VTK (XML) standard, by szaghi et al.
+
+[zarr-fortran](https://github.com/jacobwilliams/zarr-fortran): implementation of Zarr, the format for chunked, compressed N-dimensional arrays, by Jacob Williams. Read and write Zarr v2 and v3 arrays and groups.
 
 [zip-fortran](https://github.com/jacobwilliams/zip-fortran): read, write and modify ZIP archives, by Jacob Williams. Implements DEFLATE compression and decompression, ZIP64 support, and CRC checking.
 
@@ -825,6 +833,8 @@
 [cairo-fortran](https://github.com/vmagnin/cairo-fortran): libcairo bindings for Fortran from the gtk-fortran project available as a separate fpm package, by Carlos Une
 
 [fdata2pyplot](https://github.com/GasinAn/fdata2pyplot): simple module for passing Fortran output to a Python script to later use Matplotlib to make a figure, by Jiachen An
+
+[fdot](https://github.com/jacobwilliams/fdot): port of Graphviz's dot algorithm, with SVG output, by Jacob Williams. It draws directed graphs of named rounded boxes, from left to right or right to left, with cycles, self-loops, edge labels and concentrated edges.
 
 [ForCAD](https://github.com/gha3mi/forcad): library for geometric modeling, supporting B-Spline, NURBS, Bezier, and Rational Bezier curves, surfaces, and volumes, by Seyed Ali Ghasemi
 
@@ -1250,6 +1260,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [simulated-annealing](https://github.com/jacobwilliams/simulated-annealing): Simulated Annealing with Modern Fortran by Jacob Williams
 
+[sqpopt](https://github.com/jacobwilliams/sqpopt): modular sequential quadratic programming solver for large, sparse nonlinear optimization problems, by Jacob Williams
+
 
 
 ## Parallel Programming
@@ -1589,7 +1601,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 
 -----
-time elapsed (s): 2668.66
+time elapsed (s): 2626.12
 
 
-date of check: 2026-12-13 19:42:25 GMT
+date of check: 2026-12-20 10:44:07 GMT
