@@ -100,7 +100,7 @@
 
 
 
-* [Graphics, Plotting and User Interfaces](#graphics-plotting-and-user-interfaces)
+* [Graphics, Plotting, and User Interfaces](#graphics-plotting-and-user-interfaces)
 
 
 
@@ -196,7 +196,7 @@
 
 
 
-* [Quantum Chemistry and Electronic Structure](#Quantum-Chemistry-and-Electronic-Structure)
+* [Quantum Chemistry and Electronic Structure](#quantum-chemistry-and-electronic-structure)
 
 
 
@@ -208,7 +208,7 @@
 
 
 
-* [Statistics](#Statistics)
+* [Statistics](#statistics)
 
 
 
@@ -313,6 +313,8 @@
 [2L-DRM](https://github.com/erickjomp/2L-DRM): code associated with paper [Two-Layer Dynamic Recycling Model (2L-DRM): Learning from Moisture Tracking Models of Different Complexity](https://journals.ametsoc.org/view/journals/hydr/21/1/jhm-d-19-0101.1.xml), by F. Dominguez et al., <i>Journal of Hydrometeorology</i> (2020)
 
 [PrecisionSpec-Analyzer](https://github.com/Razumovskyy/PrecisionSpec-Analyzer), a high-precision tool for atmospheric absorption calculations over narrow spectral ranges, focusing on detailed spectroscopic analysis using HITRAN and HITEMP data with standard and custom line shapes for terrestrial atmospheric studies, by Mikhail Razumovskiy
+
+[swirltran](https://github.com/pueo-labs/swirltran): fluid & weather simulator, geophysical data lab, and numerical benchmark in luminous OKLab CRT phosphor, by Nick Seal
 
 
 
@@ -438,6 +440,8 @@
 
 [fxarray](https://github.com/openEarthModelling/fxarray): library for labeled multi-dimensional arrays, inspired by [xarray](https://github.com/pydata/xarray), by Fan Zhang. It provides registry-based state management for scientific simulations, with support for NetCDF/HDF5 I/O, parallel computing via MPI, and GPU/parallel kernel dispatch via Kokkos.
 
+[grizzly](https://github.com/samharrison7/grizzly): native library for tabular data analysis and manipulation using pandas-, Polars- and Arrow-like dataframes, by Sam Harrison. Supported types are int32, int64, real32, real64, logical and string.
+
 [hashmap_f90](https://github.com/jordan4ibanez/hashmap_f90): bindings to [hashmap.c](https://github.com/tidwall/hashmap.c), by jordan4ibanez
 
 [integer_set](https://github.com/jordan4ibanez/integer_set): simple unoptimized 32-bit and 64-bit integer sets, by jordan4ibanez
@@ -455,6 +459,8 @@
 [MORTon Indexer (Z-order) Fortran environment (MORTIF)](https://github.com/szaghi/MORTIF): library to encode and decode multidimensional integer indexes into Morton's Z-order, by Stefano Zaghi and Francesco Salvadore
 
 [Multidimensional Array Containers (MAC)](https://github.com/irukoa/MAC): library to create and manipulate arrays of any rank, by Álvaro R. Puente-Uriona, meant to serve as a building block for codes that expand on "rank-agnostic" programming
+
+[parameter-list](https://github.com/nncarlson/parameter-list): library providing a hierarchical, type-safe container of named values for passing configuration options and structured input data between software components, by Neil Carlson. Parameter lists can be nested to mirror the structure of an application.
 
 [repot](https://github.com/degawa/repot): abstract data types designed for the repository pattern for reading configuration files in Fortran, by Tomohiro Degawa. The repository pattern is a design pattern that makes an object persistent in a repository and reconstructs it from the repository. [Repot_examples](https://github.com/degawa/repot_examples) has practical usage examples.
 
@@ -637,6 +643,8 @@
 [fortzip](https://github.com/lazy-fortran/fortzip): DEFLATE (RFC 1951), zlib (RFC 1950) and gzip (RFC 1952) compression and decompression with CRC-32 and Adler-32, by Christopher Albert
 
 [fyajl](https://github.com/nncarlson/fyajl): streaming JSON parser that implements the YAJL 2.1 parsing features exposed by [YAJL-Fort 1.4](https://github.com/nncarlson/yajl-fort), by Neil Carlson. It delivers SAX-style events through type-bound callbacks, allowing applications to populate their own data structures directly and enforce application-specific constraints during parsing, without constructing an intermediate JSON tree.
+
+[Hierarchical Data Format in Fortran (HDFor)](https://github.com/szaghi/HDFor): reader and writer of the HDF5 file format, creating files that h5dump, h5py and ParaView open, by Stefano Zaghi. It is faster than HDF5 library 2.3.0.
 
 [High Performance Parallel Data Interface to HDF5 (h5part)](https://github.com/zoziha/h5part): interface to the structured HDF5 data format that stores multiple time-step data for particle simulation scenarios and can be used for ParaView / VisIt visualization, by zoziha
 
@@ -874,6 +882,8 @@
 
 [fplot](https://github.com/jchristopherson/fplot): provides a convenient interface for plotting with Gnuplot, by jchristopherson
 
+[fplot.cli](https://github.com/davidpfister/fplot.cli): saves fplotlib figures as JSON, and draws them from the command line, by David Pfister
+
 [fplotlib](https://github.com/fortran-lang/fplotlib): plotting library with a pylab-style API, writing SVG, PNG, PDF and EPS, by Ondřej Čertík and José Alves
 
 [fplt](https://github.com/sebastian-mutz/fplt): scientific plotting library for producing high-quality ("publication-ready") figures quickly by leveraging the GMT(Generic Mapping Tools) C-API and Fortran's derived types, by Sebastian G. Mutz. FPLT includes procedures for producing geographical maps, xy-plots, heat maps, animated figures, and more.
@@ -918,6 +928,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 ## Interoperability
 
+[Advanced Options and Tables in Universal Scripting (AOTUS)](https://github.com/haraldkl/aotus): wrapper around the C-API of the Lua scripting language, allowing a convenient usage of Lua scripts as configuration files in Fortran applications.
+
 [arrow-fortran](https://github.com/ludnic/arrow-fortran): automatic bindings by Ludovico Nicotina and Vincent Magnin to the C API for the arrow project. [Arrow](https://arrow.apache.org/) is a language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic operations on modern hardware like CPUs and GPUs. 
 
 [dynload-julia](https://github.com/yundantianchang/dynload-julia): dynamically load Julia from Fortran, by brocolis
@@ -959,6 +971,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 ## Interpolation
 
 [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran): Multidimensional B-Spline Interpolation of Data on a Regular Grid, by Jacob Williams
+
+[cubicsplines](https://github.com/thomasbiekoetter/cubicsplines): package for one-dimensional cubic spline interpolation, including evaluation of the function value, first derivative, and second derivative, by Thomas Biekötter. It is numerically robust and thread-safe.
 
 [finterp](https://github.com/jacobwilliams/finterp): performs multidimensional (1D-6D) linear interpolation of data on a regular grid, by Jacob Williams. The code is written in modern Fortran (2003/2008) and is object-oriented and thread safe.
 
@@ -1280,6 +1294,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [Framework for Extensible Asynchronous Task Scheduling (FEATS)](https://github.com/sourceryinstitute/FEATS): project to develop a parallel Fortran 2018 asynchronous, task-scheduling framework for use in a range of applications, from sourceryinstitute
 
+[ftask](https://github.com/jacobwilliams/ftask): library for running tasks asynchronously, by Jacob Williams. Tasks and the dependencies between them form a directed acyclic graph (DAG), and with OpenMP, a task starts as soon as all of its dependencies have finished and a thread is free, so independent branches of the graph run in parallel.
+
 [HPC Environment, Ranks, Accounting, Logging, Devices (HERALD)](https://github.com/szaghi/HERALD): ranks and node topology, named timers reduced over the ranks, the memory budget of a rank, messages with the rank prefix, a fatal path that stops every rank, and the binding of ranks to devices, by Stefano Zaghi
 
 [OpenACC Fortran Memory Library (OAFML)](https://github.com/szaghi/OAFML): eases handling OpenACC memory offloading on devices (GPU), in Fortran 2003+ with OpenACC directives standard compliant, by Francesco Salvadore et al. 
@@ -1302,6 +1318,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 [FLUE_Lat](https://github.com/RJaBi/FLUE_Lat): calculates various gluonic quantities in lattice QCD, including various wilson loops or F_uv, by Ryan Bignell
 
+[thermalfunctions](https://github.com/thomasbiekoetter/thermalfunctions): package that computes thermal one-loop functions in 4D finite-temperature quantum field theory, by Thomas Biekötter. It provides both exact numerical evaluation and fast spline-interpolated approximations for bosonic and fermionic thermal functions.
+
 
 
 ## Plasma Physics
@@ -1319,6 +1337,8 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 [fundamental_constants](https://github.com/vmagnin/fundamental_constants): modules with the CODATA fundamental physical constants, generated by a Python script from the NIST website, by Vincent Magnin
 
 [Neural-Network-Quantum-States](https://github.com/acbbullock/Neural-Network-Quantum-States): machine learning demonstration of neural network quantum states, by acbbullock
+
+[QuantumGeneralModule](https://github.com/l1Ha/QuantumGeneralModule): library for quantum dynamics, including discrete variable representation (DVR), split-operator and Krylov wavepacket propagation, quantum scattering, high-harmonic generation, nonadiabatic dynamics, and molecular rovibrational calculations, by Hao Li. Includes a companion Python analysis package and supports OpenMP and optional GPU acceleration.
 
 [signedMCRT](https://github.com/lewisfish/signedMCRT): use of signed distance fields in Monte Carlo Radiative Transfer, by Lewis McMillan. This allows modelling of smooth surfaces without the need to use triangle or similar meshes.
 
@@ -1601,7 +1621,7 @@ from the companion website to the book [CUDA Fortran for Scientists and Engineer
 
 
 -----
-time elapsed (s): 2626.12
+time elapsed (s): 2418.66
 
 
-date of check: 2026-12-20 10:44:07 GMT
+date of check: 2026-12-27 11:43:20 GMT
